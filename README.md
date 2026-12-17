@@ -1,3 +1,11 @@
+# Latest: CTR Pulse 2.2
+
+[Download the 2.2 homebrew binary](v2.2/sd/3ds/CTRPulse22/CTRPulse22.3dsx) | [2.2 source and installation](v2.2/README.md)
+
+The original 2.0 documentation follows below.
+
+---
+
 # CTR Pulse 2.0
 
 Native infrared remote for the original Nintendo 3DS (CTR-001) with Luma3DS. Both transmitters use the console's rear IR window. The app contains the Samsung and LG layouts, four universal libraries, a Flipper file reader and writer, and a two-sample learner. There is no network relay, external emitter or installation to system memory.

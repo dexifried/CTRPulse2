@@ -1,0 +1,19 @@
+# Preserve the exact bytes consumed by the assembler and hashed release manifests.
+*.ir -text
+*.irtest -text
+*.3dsx binary
+*.elf binary
+*.bin binary
+*.png binary
+*.ttf binary
+*.zip binary
+*.csv -text
+*.txt -text
+*.md -text
+*.c -text
+*.h -text
+*.S -text
+*.py -text
+*.ps1 -text
+Makefile -text
+LICENSE -text

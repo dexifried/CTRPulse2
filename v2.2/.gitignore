@@ -1,0 +1,11 @@
+native/build/
+test-output/
+__pycache__/
+*.pyc
+# Private console data and user-learned signals
+sd/3ds/*/events.csv
+sd/3ds/*/last_rx.bin
+sd/3ds/*/rx-*.bin
+sd/3ds/*/rx.next
+sd/3ds/*/MyRemote.ir*
+sd/3ds/*/remotes/

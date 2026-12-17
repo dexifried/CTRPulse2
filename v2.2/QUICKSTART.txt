@@ -1,0 +1,46 @@
+CTR Pulse 2.1     Original Nintendo 3DS (CTR-001) with Luma3DS
+===============================================================
+
+Copy the 3ds folder to the root of the SD card and merge folders.
+Start CTR Pulse 2.1 from Homebrew Launcher. Keep version 2.0 for comparison.
+The new app is /3ds/CTRPulse21/CTRPulse21.3dsx. No firmware install.
+
+Smart TV navigation
+-------------------
+1. Press L and choose Samsung, or LG for the tested RCA webOS TV.
+2. Stay on SIR. Aim the rear IR window at the TV's receiver from nearby.
+3. Tap TV pad at the top of the touchscreen, or hold SELECT and press X.
+4. Use the D-pad to move the TV cursor. A selects, B goes back, X opens
+   Home or Smart Hub. L and R adjust volume. Tap Menu, Exit, Input or Info.
+   Touch controls in TV pad send immediately. Y returns to the regular grid.
+5. On the regular grid, select a button and press A to send. For Power,
+   hold SELECT and press A. START exits. R changes the output.
+
+Learn a button by pointing a remote at the 3DS
+----------------------------------------------
+1. On a regular Samsung or LG grid, press X. Aim the handset at the rear
+   IR window of the 3DS from about 2 to 10 cm away. Aim away from the TV.
+2. Start with Auto. Press A and briefly tap one key while Listening appears.
+   If you see one burst, press L for experimental Direct RX, then press A
+   and tap the handset key again. Direct RX briefly wakes the receiver.
+3. Release the handset button. Press A and tap THE SAME handset key again.
+   When two samples match, use X to name it, then A to save to My remote.
+4. Exit with START, put the handset away and relaunch. Press L to open
+   My remote, choose the saved button and press A. Check the appliance.
+   A successful save alone does not confirm playback.
+
+In Learn, L switches between Auto and Direct RX. Y changes decoding mode.
+SELECT cycles Auto or Raw rates, R restarts, B leaves without saving.
+If Direct RX is unavailable, return to Auto with L and try the next rate.
+If cleanup fails, exit with START. If needed, restart the console.
+If a TX-RC timing warning stops output, switch back to SIR with R.
+
+The app reads Flipper .ir files in /3ds/CTRPulse21/remotes/ and stores
+your keys in /3ds/CTRPulse21/MyRemote.ir. Back up these files before
+removing the app. Older remotes can be copied into the new remotes folder.
+For troubleshooting, keep events.csv, last_rx.bin and the rx-XX.bin files
+private. No soundbar brand or model is needed to attempt learning.
+
+The tested soundbar responded to both learned volume commands using Auto
+and SIR. TV navigation, Direct RX and soundbar Power need field checks.
+Operate only your own equipment or devices you have permission to use.
