@@ -1,0 +1,52 @@
+CTR Pulse 2.0 for the original Nintendo 3DS
+============================================
+
+Copy the 3ds folder to the SD card root and merge folders.
+Launch CTR Pulse 2 from Homebrew Launcher. Version 1.1 can stay installed.
+The only required file is /3ds/CTRPulse2/CTRPulse2.3dsx.
+
+Try the working remote first
+----------------------------
+Select Samsung, aim the rear IR window at your TV, and tap A for Vol -.
+Select Vol + and tap A to restore it. For Power, hold SELECT and tap A.
+
+Learn a button without a PC
+----------------------------
+1. On the Samsung screen, press X. Point a regular IR remote at the rear
+   window of the 3DS from 2 to 10 cm away. Aim away from the TV.
+2. Press A on the 3DS. While Listening is visible, tap and release one
+   handset key. A volume key is a good first test.
+3. Press A on the 3DS again and tap the same handset key once more.
+4. After two matching samples, use X to name the key or keep its generated
+   name. Press A to save it. Confirm the screen says Saved to My remote.
+5. Exit with START. Put the original handset away, relaunch CTR Pulse 2,
+   press L and open My remote. Select the saved key and press A.
+6. Confirm the TV actually responds. A message on the 3DS alone cannot
+   verify that the TV received a command.
+
+If Auto fails, Y cycles Auto, Raw and Burst before recording.
+Use Raw when the carrier is visible but the protocol is unfamiliar.
+Try Burst if you see UART bytes without a usable carrier. Some smart
+remotes use radio for volume and only emit IR on certain keys.
+
+More controls
+-------------
+L opens Remotes. R changes output. X learns or saves a universal code.
+Y checks TX-RC once or opens details. B opens Tools or goes back.
+Use the arrows to change pages. The D-pad moves one button at a time.
+Tap a button to select it, then tap Send or press A.
+For TX-RC press R from SIR, then Y to check the pin, then A to send.
+A recording longer than 750 ms requires SELECT + A. Hold B to cancel
+during a pause. Use the controls only on devices you have permission to operate.
+
+Use Flipper remotes
+-------------------
+Copy .ir files to /3ds/CTRPulse2/remotes/ and reopen the app.
+Press L for the built-in Samsung, LG, TV, Audio, Projector, Air conditioner
+and SD remotes. For a universal category, pick a function and test one
+candidate with A. Save a working candidate with X. Hold-to-test is off
+by default. Enable it in Tools only if you want to step through a group.
+
+Personal buttons are stored in /3ds/CTRPulse2/MyRemote.ir.
+Keep a backup before removing the app. Imported files are read only.
+The app uses the built-in emitter only. No transmitter accessory is needed.

@@ -1,0 +1,7 @@
+tv.ir 771 {('parsed', 'ok'): 456, ('raw', 'ok'): 315}
+audio.ir 727 {('parsed', 'ok'): 715, ('raw', 'ok'): 12}
+projector.ir 187 {('parsed', 'ok'): 144, ('raw', 'ok'): 43}
+ac.ir 289 {('raw', 'ok'): 272, ('parsed', 'ok'): 17}
+test_nec42ext.irtest 17 {('parsed', 'ok'): 17}
+Native input, TX plan, export and re-import complete.
+Build SHA-256 584b7de37219d2e28308a2b31fdec271cb04a1665ecf5a3aa7b2b09847533fb0

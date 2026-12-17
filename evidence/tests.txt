@@ -1,0 +1,45 @@
+test_fixed (test_bounds.Bounds.test_fixed) ... ok
+test_lg_extra_fields (test_bounds.Bounds.test_lg_extra_fields) ... ok
+test_marker_preserved (test_bounds.Bounds.test_marker_preserved) ... ok
+test_max_frames (test_bounds.Bounds.test_max_frames) ... ok
+test_moving_window_limits (test_bounds.Bounds.test_moving_window_limits) ... ok
+test_pioneer_multiple_complete_frames (test_bounds.Bounds.test_pioneer_multiple_complete_frames) ... ok
+test_short_nec_repeats (test_bounds.Bounds.test_short_nec_repeats) ... ok
+test_timing_too_large_not_partially_sent (test_bounds.Bounds.test_timing_too_large_not_partially_sent) ... ok
+test_frame_count_and_trim (test_controls.Buttons.test_frame_count_and_trim) ... ok
+test_hold_release_and_stop (test_controls.Buttons.test_hold_release_and_stop) ... ok
+test_library_search (test_controls.Buttons.test_library_search) ... ok
+test_long_tx_requires_chord_and_cancels (test_controls.Buttons.test_long_tx_requires_chord_and_cancels) ... ok
+test_rc_toggle (test_controls.Buttons.test_rc_toggle) ... ok
+test_sony_repeat_train (test_controls.Buttons.test_sony_repeat_train) ... ok
+test_alternate_ir_modes (test_controls.Original.test_alternate_ir_modes) ... ok
+test_navigation (test_controls.Original.test_navigation) ... ok
+test_previous_packets (test_controls.Original.test_previous_packets) ... ok
+test_start_and_power (test_controls.Original.test_start_and_power) ... ok
+test_bad_files (test_controls.SD.test_bad_files) ... ok
+test_duplicate_and_corrupt (test_controls.SD.test_duplicate_and_corrupt) ... ok
+test_failures_and_restore (test_controls.SD.test_failures_and_restore) ... ok
+test_import_copy_and_export (test_controls.SD.test_import_copy_and_export) ... ok
+test_nul_bom_and_crlf (test_controls.SD.test_nul_bom_and_crlf) ... ok
+test_rename_reorder_and_remove (test_controls.SD.test_rename_reorder_and_remove) ... ok
+test_failures (test_driver.Driver.test_failures) ... ok
+test_guard_and_full_frame (test_driver.Driver.test_guard_and_full_frame) ... ok
+test_ipc (test_driver.Driver.test_ipc) ... ok
+test_no_access_if_unverified (test_driver.Driver.test_no_access_if_unverified) ... ok
+test_preemption (test_driver.Driver.test_preemption) ... ok
+test_probe_failure (test_driver.Driver.test_probe_failure) ... ok
+test_abort_without_carrier (test_learning.Learn.test_abort_without_carrier) ... ok
+test_bad_edges (test_learning.Learn.test_bad_edges) ... ok
+test_batched_counts_and_fault (test_learning.Learn.test_batched_counts_and_fault) ... ok
+test_burst_timing_fallback (test_learning.Learn.test_burst_timing_fallback) ... ok
+test_direction_and_map (test_learning.Learn.test_direction_and_map) ... ok
+test_full_physical_interface_simulation (test_learning.Learn.test_full_physical_interface_simulation) ... ok
+test_mixed_signals_keep_raw (test_learning.Learn.test_mixed_signals_keep_raw) ... ok
+test_no_unconfirmed_write (test_learning.Learn.test_no_unconfirmed_write) ... ok
+test_noisy_capture (test_learning.Learn.test_noisy_capture) ... ok
+test_raw_unknown_mismatch_relaunch (test_learning.Learn.test_raw_unknown_mismatch_relaunch) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 28.673s
+
+OK
